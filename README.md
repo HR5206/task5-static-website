@@ -9,7 +9,7 @@ Name: Harish Raghav
 - Site is live using the main branch and root folder
 
 ## Live Website
-(paste your GitHub Pages link here after you enable it)
+(https://hr5206.github.io/task5-static-website/)
 
 ## How to run locally
 Just open `index.html` in any browser.
